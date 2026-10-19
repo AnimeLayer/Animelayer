@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "versionCode": 170,
-  "versionName": "1.0.51",
-  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/macos-latest/animelayer_macos_1.0.0+170.zip",
-  "notes": "Assistente de ajuda que se atualiza sozinho, com resposta nova sobre como funciona o XP. Transicao do episodio pronto mais suave, sem saltos no logo. Textos legais atualizados.",
-  "notesEn": "Help assistant that updates itself, with a new answer about how XP works. Smoother episode-ready transition with no logo jumps. Updated legal texts."
+  "versionCode": 171,
+  "versionName": "1.0.52",
+  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/macos-latest/animelayer_macos_1.0.0+171.zip",
+  "notes": "Relatorios de erros automaticos e anonimos (podes desligar em Definicoes). Ao saltar no video com o buffer preso, o video recupera nesse ponto. Textos legais atualizados.",
+  "notesEn": "Automatic anonymous error reports (you can turn them off in Settings). When you seek with a stuck buffer, the video now recovers at that point. Updated legal texts."
 }
