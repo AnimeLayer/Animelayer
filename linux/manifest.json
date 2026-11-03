@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "versionCode": 171,
-  "versionName": "1.0.52",
-  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/linux-latest/animelayer_linux_1.0.0+171.AppImage",
-  "notes": "Relatorios de erros automaticos e anonimos (podes desligar em Definicoes). Ao saltar no video com o buffer preso, o video recupera nesse ponto. Textos legais atualizados.",
-  "notesEn": "Automatic anonymous error reports (you can turn them off in Settings). When you seek with a stuck buffer, the video now recovers at that point. Updated legal texts."
+  "versionCode": 173,
+  "versionName": "1.0.54",
+  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/linux-latest/animelayer_linux_1.0.0+173.AppImage",
+  "notes": "Aviso quando o video fica preso, com 'Tentar de novo' e 'Outra fonte'. Novos: separador Wallpapers e 'Comunidade em numeros' na pagina do anime. Generos clicaveis, 'Ver mais' nas recomendacoes, nota em x/100 e convites para avaliar. Listas, pesquisa e fontes com cartoes por fila a escolher; botoes maiores na pagina das Fontes. Popup do LayerTranslate redesenhado.",
+  "notesEn": "Warning when the video gets stuck, with 'Try again' and 'Other source'. New: Wallpapers tab and 'Community in numbers' on the anime page. Clickable genres, 'See more' on recommendations, score shown as x/100 and invites to rate. Lists, search and sources let you choose cards per row; bigger buttons on the Sources page. Redesigned LayerTranslate popup."
 }
