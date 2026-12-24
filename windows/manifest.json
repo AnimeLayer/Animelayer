@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "versionCode": 174,
-  "versionName": "1.0.55",
-  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/windows-latest/animelayer_windows_1.0.0+174.zip",
-  "notes": "Novo bloco 'Saiu para ti' na pagina inicial: os episodios novos que ainda nao viste, num carrossel com a lista do dia. Perfil: fundo personalizado (imagem ou GIF), separador Estilo (cartoes e texto) e vitrines redesenhadas. Notificacoes com os nomes em ingles. Corrigido o episodio visto que desmarcava sozinho e a transicao do proximo episodio no leitor.",
-  "notesEn": "New 'Out for you' block on the home page: new episodes you haven't watched yet, in a carousel with a list by day. Profile: custom background (image or GIF), a Style tab (cards and text) and a redesigned showcase editor. Notifications now use English titles. Fixed a watched episode un-marking itself, and the next-episode transition in the player."
+  "versionCode": 175,
+  "versionName": "1.0.56",
+  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/windows-latest/animelayer_windows_1.0.0+175.zip",
+  "notes": "Temporadas com página própria: capa, sinopse, episódios, avaliações e fórum, com passagem para a temporada anterior e seguinte. Entrada renovada: ecrã de sessão iniciada e uma transição animada ao escolher o perfil, enquanto a página inicial carrega. Página inicial: rodapé novo, filas que se arrastam com o rato, botões do destaque mais fáceis de acertar e sem a fila Top 100 repetida. Conquistas: cada grau com o seu aspeto, lendárias com brilho e um ícone próprio para cada uma. Gostos em avaliações passam a contar para a reputação. Aviso claro ao publicar demasiado depressa. Correções: fontes de outras temporadas misturadas na 1.ª temporada, textos por traduzir, mensagens de erro e proteção de dados nos relatórios.",
+  "notesEn": "Seasons now have their own page: cover, synopsis, episodes, ratings and forum, with quick jumps to the previous and next season. A new way in: a signed-in screen and an animated transition when you pick your profile, while the home page loads. Home page: new footer, rows you can drag with the mouse, easier banner buttons and no more duplicated Top 100 row. Achievements: each rarity has its own look, legendary ones shine, and every badge has its own icon. Likes on your ratings now count towards reputation. A clear notice when you post too fast. Fixes: sources from other seasons mixed into season 1, untranslated texts, error messages and data protection in error reports."
 }
