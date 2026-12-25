@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "versionCode": 177,
-  "versionName": "1.0.58",
-  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/linux-latest/animelayer_linux_1.0.0+177.AppImage",
-  "notes": "Ambiente festivo até 6 de janeiro: neve, gorro de Natal no logótipo, árvore e saudação (desliga-se em Definições > Geral). Nova página de fim de temporada no leitor, com avaliações da comunidade, fórum e passagem para a temporada seguinte. Definições novas do leitor: episódio seguinte automático, saltar abertura e final, lembrar volume, legendas e cor. As notificações e o correio que chegam com a app fechada aparecem primeiro em cartões ao entrar, até 3 de cada vez. Listas públicas com reações e novos graus de nível. Correções: respostas duplicadas no fórum, episódio errado em packs com numeração contínua (como o One Piece), aviso de pré-carregamento visível durante o episódio e um ecrã que piscava a vermelho ao marcar notificações como lidas.",
+  "versionCode": 178,
+  "versionName": "1.0.59",
+  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/linux-latest/animelayer_linux_1.0.0+178.AppImage",
+  "notes": "Corrigido: o Demon Slayer (e séries parecidas) já mostra fontes a partir da temporada 2, e as fontes são as da temporada certa. O aviso de pré-carregamento aparece um pouco mais abaixo. Novos preços na loja: vitrines (1000 moedas no total) e molduras a 500, 1000 ou 2500.",
   "notesEn": "Same as Windows."
 }
