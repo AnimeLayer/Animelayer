@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "versionCode": 175,
-  "versionName": "1.0.56",
-  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/linux-latest/animelayer_linux_1.0.0+175.AppImage",
-  "notes": "Temporadas com página própria: capa, sinopse, episódios, avaliações e fórum, com passagem para a temporada anterior e seguinte. Entrada renovada: ecrã de sessão iniciada e uma transição animada ao escolher o perfil, enquanto a página inicial carrega. Página inicial: rodapé novo, filas que se arrastam com o rato, botões do destaque mais fáceis de acertar e sem a fila Top 100 repetida. Conquistas: cada grau com o seu aspeto, lendárias com brilho e um ícone próprio para cada uma. Gostos em avaliações passam a contar para a reputação. Aviso claro ao publicar demasiado depressa. Correções: fontes de outras temporadas misturadas na 1.ª temporada, textos por traduzir, mensagens de erro e proteção de dados nos relatórios.",
-  "notesEn": "Same as Windows."
+  "versionCode": 176,
+  "versionName": "1.0.57",
+  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/linux-latest/animelayer_linux_1.0.0+176.AppImage",
+  "notes": "Visual renovado em quase toda a app: notificações, definições, fóruns, rankings, calendário, listas, pesquisa, página inicial, detalhes, leitor e painéis. Correio novo: cartas entre membros e da AnimeLayer, com prémios para recolher. Oferta de molduras, molduras de evento e graus, e dez molduras novas. As moedas chamam-se agora LayerCoins. Conquistas redesenhadas. Moderação e punições melhoradas. Correções: etiqueta de pack nas fontes, avatares com moldura no sítio certo e botões de resposta no fórum.",
+  "notesEn": "A refreshed look across almost the whole app: notifications, settings, forums, rankings, calendar, lists, search, home, details, player and panels. New Mail: letters between members and from AnimeLayer, with rewards to claim. Gift frames to other members, event frames and grades, plus ten new frames. Coins are now called LayerCoins. Achievements redesigned. Better moderation tools and punishments. Fixes: the pack label on sources, framed avatars now line up, and forum reply buttons."
 }
