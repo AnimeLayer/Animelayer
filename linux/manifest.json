@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "versionCode": 178,
-  "versionName": "1.0.59",
-  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/linux-latest/animelayer_linux_1.0.0+178.AppImage",
-  "notes": "Corrigido: o Demon Slayer (e séries parecidas) já mostra fontes a partir da temporada 2, e as fontes são as da temporada certa. O aviso de pré-carregamento aparece um pouco mais abaixo. Novos preços na loja: vitrines (1000 moedas no total) e molduras a 500, 1000 ou 2500.",
+  "versionCode": 179,
+  "versionName": "1.0.60",
+  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/linux-latest/animelayer_linux_1.0.0+179.AppImage",
+  "notes": "Corrigido: as fontes dos episódios estão mais certas — One Piece, Naruto (clássico e Shippuden por temporadas, sem misturar com o Boruto) e Black Clover temporada 2 já mostram os episódios corretos.",
   "notesEn": "Same as Windows."
 }
