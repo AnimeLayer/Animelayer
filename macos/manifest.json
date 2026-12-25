@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "versionCode": 176,
-  "versionName": "1.0.57",
-  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/macos-latest/animelayer_macos_1.0.0+176.zip",
-  "notes": "Visual renovado em quase toda a app: notificações, definições, fóruns, rankings, calendário, listas, pesquisa, página inicial, detalhes, leitor e painéis. Correio novo: cartas entre membros e da AnimeLayer, com prémios para recolher. Oferta de molduras, molduras de evento e graus, e dez molduras novas. As moedas chamam-se agora LayerCoins. Conquistas redesenhadas. Moderação e punições melhoradas. Correções: etiqueta de pack nas fontes, avatares com moldura no sítio certo e botões de resposta no fórum.",
-  "notesEn": "A refreshed look across almost the whole app: notifications, settings, forums, rankings, calendar, lists, search, home, details, player and panels. New Mail: letters between members and from AnimeLayer, with rewards to claim. Gift frames to other members, event frames and grades, plus ten new frames. Coins are now called LayerCoins. Achievements redesigned. Better moderation tools and punishments. Fixes: the pack label on sources, framed avatars now line up, and forum reply buttons."
+  "versionCode": 177,
+  "versionName": "1.0.58",
+  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/macos-latest/animelayer_macos_1.0.0+177.zip",
+  "notes": "Ambiente festivo até 6 de janeiro: neve, gorro de Natal no logótipo, árvore e saudação (desliga-se em Definições > Geral). Nova página de fim de temporada no leitor, com avaliações da comunidade, fórum e passagem para a temporada seguinte. Definições novas do leitor: episódio seguinte automático, saltar abertura e final, lembrar volume, legendas e cor. As notificações e o correio que chegam com a app fechada aparecem primeiro em cartões ao entrar, até 3 de cada vez. Listas públicas com reações e novos graus de nível. Correções: respostas duplicadas no fórum, episódio errado em packs com numeração contínua (como o One Piece), aviso de pré-carregamento visível durante o episódio e um ecrã que piscava a vermelho ao marcar notificações como lidas.",
+  "notesEn": "Same as Windows."
 }
