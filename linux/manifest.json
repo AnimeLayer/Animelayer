@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "versionCode": 179,
-  "versionName": "1.0.60",
-  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/linux-latest/animelayer_linux_1.0.0+179.AppImage",
-  "notes": "Corrigido: as fontes dos episódios estão mais certas — One Piece, Naruto (clássico e Shippuden por temporadas, sem misturar com o Boruto) e Black Clover temporada 2 já mostram os episódios corretos.",
+  "versionCode": 180,
+  "versionName": "1.0.61",
+  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/linux-latest/animelayer_linux_1.0.0+180.AppImage",
+  "notes": "Hatch Day! Adota um pet e dá-lhe um lar no teu perfil, cria o teu avatar, visita a nova Loja (ainda em manutenção) e a Oficina, onde podes reportar erros e ganhar recompensas. Fórum, perfis, rankings e notificações renovados, e a AnimeLayer tem casa nova em animelayer.app (support@animelayer.app). Correções: as músicas de abertura e fim voltam a tocar, mudança de episódio no leitor, Minha Lista e Seguir em todas as temporadas, atualizações da app, comandos no Android e TV, e segurança reforçada.",
   "notesEn": "Same as Windows."
 }

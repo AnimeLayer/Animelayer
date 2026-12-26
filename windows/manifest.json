@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "versionCode": 179,
-  "versionName": "1.0.60",
-  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/windows-latest/animelayer_windows_1.0.0+179.zip",
-  "notes": "Corrigido: as fontes dos episódios estão mais certas — One Piece, Naruto (clássico e Shippuden por temporadas, sem misturar com o Boruto) e Black Clover temporada 2 já mostram os episódios corretos.",
-  "notesEn": "Fixed: sources now match the right episode more often — One Piece, Naruto (classic and Shippuden by season, no longer mixed with Boruto) and Black Clover season 2 now show the correct episodes."
+  "versionCode": 180,
+  "versionName": "1.0.61",
+  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/windows-latest/animelayer_windows_1.0.0+180.zip",
+  "notes": "Hatch Day! Adota um pet e dá-lhe um lar no teu perfil, cria o teu avatar, visita a nova Loja (ainda em manutenção) e a Oficina, onde podes reportar erros e ganhar recompensas. Fórum, perfis, rankings e notificações renovados, e a AnimeLayer tem casa nova em animelayer.app (support@animelayer.app). Correções: as músicas de abertura e fim voltam a tocar, mudança de episódio no leitor, Minha Lista e Seguir em todas as temporadas, atualizações da app, comandos no Android e TV, e segurança reforçada.",
+  "notesEn": "Hatch Day! Adopt a pet and give it a home on your profile, create your own avatar, visit the new Store (in maintenance for now) and the Workshop, where you can report bugs and earn rewards. The forum, profiles, rankings and notifications got a refresh, and AnimeLayer has a new home at animelayer.app (support@animelayer.app). Fixes: anime openings and endings play again, changing episodes in the player, My List and Subscribe on every season, app updates, Android and TV controls, and tighter security."
 }
