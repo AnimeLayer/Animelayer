@@ -1814,7 +1814,7 @@
     "sou novo"
    ],
    "l": [
-    "Bem-vindo! Em poucos passos: 1) entras com o Discord ou o Google; 2) escolhes ou crias um perfil; 3) nas Definições adicionas o addon que quiseres usar para ter fontes; 4) abres uma obra e carregas para ver. O resto (lista, avisos, fórum, XP) vais descobrindo pelo caminho."
+    "Bem-vindo! Em poucos passos: 1) entras com o Discord ou o Google; 2) escolhes ou crias um perfil; 3) abres uma obra e juntas à tua lista; 4) subscreves para receber aviso dos episódios novos. O resto (calendário, fórum, avaliações, XP) vais descobrindo pelo caminho."
    ]
   },
   "p2p": {
@@ -1836,7 +1836,7 @@
     "sem ninguem a partilhar"
    ],
    "l": [
-    "É uma forma de partilhar ficheiros em que as pessoas trocam pedaços entre si, em vez de tudo vir de um só servidor. A app trata disso por ti e mostra o episódio enquanto vai descarregando. Nesse tipo de partilha, o teu endereço de rede fica visível para quem está a partilhar o mesmo ficheiro; se isso te preocupa, podes usar uma VPN."
+    "É uma forma de partilhar ficheiros em que as pessoas trocam pedaços entre si, em vez de tudo vir de um só servidor. A app trata disso por ti e mostra o episódio enquanto vai descarregando. Nesse tipo de partilha, o teu endereço de rede fica visível para quem está a partilhar o mesmo ficheiro."
    ]
   },
   "addon_erro": {
@@ -2274,7 +2274,108 @@
     "mais como este"
    ],
    "l": [
-    "Na barra lateral da página de uma obra aparecem as obras mais recomendadas pela comunidade a quem gostou daquela, com a percentagem de afinidade ao lado."
+    "Na barra lateral da página de uma obra aparecem as obras mais recomendadas pela comunidade a quem gostou daquela. O número ao lado (por exemplo \"Nota 80/100\") é a nota geral dessa obra, não uma percentagem de afinidade. Se quiseres ver mais, carrega em \"Ver mais\" ao lado do título \"Recomendados\": abre uma lista maior."
+   ]
+  },
+  "wallpapers": {
+   "t": "Wallpapers das obras",
+   "k": [
+    "wallpapers",
+    "wallpaper",
+    "fundos de ecra",
+    "imagens da obra",
+    "imagens de fundo da obra",
+    "ver imagens da obra",
+    "=onde estao os wallpapers",
+    "galeria de imagens"
+   ],
+   "l": [
+    "Na página de uma obra há o separador \"Wallpapers\", entre \"Elenco\" e \"Avaliações\". Mostra uma grelha com imagens da obra (até 40, as mais votadas primeiro e sem textos por cima). Carrega numa para a ver grande, passa para as outras com as setas e usa \"Abrir original\" para a abrires no navegador no tamanho máximo, de onde a podes guardar. Se uma obra ainda não tiver imagens, o separador avisa-te."
+   ]
+  },
+  "comunidade_numeros": {
+   "t": "Comunidade em números",
+   "k": [
+    "comunidade em numeros",
+    "estatisticas da obra",
+    "estatisticas da comunidade",
+    "quantas pessoas veem",
+    "quantos membros veem",
+    "progresso medio",
+    "quem esta a ver esta obra",
+    "numeros da comunidade"
+   ],
+   "l": [
+    "Na visão geral de cada obra há o cartão \"Comunidade em números\", com dados reais da AnimeLayer: quantas pessoas têm a obra na lista, quantas estão a ver, quantas já acabaram e quantas planeiam ver, o progresso médio, os subscritores, os tópicos e comentários no fórum e a nota média com as barras de 1 a 5 estrelas. Mostra também o episódio mais visto. Se carregares na nota, abres o separador de avaliações."
+   ]
+  },
+  "cartoes_por_fila": {
+   "t": "Cartões por fila",
+   "k": [
+    "cartoes por fila",
+    "quantos cartoes por fila",
+    "mais cartoes por linha",
+    "cartoes maiores",
+    "cartoes mais pequenos",
+    "fontes por fila",
+    "colunas da lista",
+    "tamanho dos cartoes",
+    "mudar o numero de colunas"
+   ],
+   "l": [
+    "Nas listas de animes, nos resultados da pesquisa e na página das fontes há um botão com um ícone de grelha: escolhes quantos cartões queres por fila (\"Auto\" ou de 2 a 8 nas listas e na pesquisa; de 2 a 4 nas fontes). Menos cartões por fila = cartões maiores, mais fáceis de ler ao longe. A tua escolha fica guardada."
+   ]
+  },
+  "generos_atalho": {
+   "t": "Géneros clicáveis",
+   "k": [
+    "generos clicaveis",
+    "ver animes do mesmo genero",
+    "animes do mesmo genero",
+    "atalho dos generos",
+    "clicar no genero",
+    "mais animes deste genero"
+   ],
+   "l": [
+    "Na página de uma obra, nos detalhes, cada género é clicável: ao carregares, abre a lista de animes com esse género já marcado. Para voltares, usa a seta de voltar no canto da página."
+   ]
+  },
+  "video_preso": {
+   "t": "O vídeo ficou preso",
+   "k": [
+    "video preso",
+    "o video ficou preso",
+    "video parado",
+    "aviso de video preso",
+    "tentar de novo",
+    "outra fonte",
+    "o buffer nao anda",
+    "buffer parado",
+    "buffer preso",
+    "a barra nao avanca",
+    "o buffer nao aumenta"
+   ],
+   "l": [
+    "Quando o vídeo fica parado cerca de 25 segundos sem o buffer avançar (e não foste tu a pôr em pausa), aparece um aviso com dois botões: \"Tentar de novo\" volta a ligar a mesma fonte e \"Outra fonte\" leva-te à lista para escolheres outra. Se não aparecer o aviso, espera um pouco: o leitor tem paciência antes de desistir da ligação.",
+    "Se continuar a ficar preso na mesma fonte, volta à página das fontes e escolhe outra: algumas têm partes do ficheiro difíceis de obter naquele momento. Fontes com mais gente a partilhar costumam arrancar mais depressa."
+   ]
+  },
+  "fontes_navegar": {
+   "t": "Mudar de episódio na página das fontes",
+   "k": [
+    "episodio anterior",
+    "proximo episodio",
+    "ir para a pagina do anime",
+    "botoes da pagina das fontes",
+    "mudar de episodio nas fontes",
+    "avancar episodio nas fontes",
+    "passo ao proximo episodio nas fontes",
+    "passar ao proximo episodio nas fontes",
+    "proximo episodio nas fontes",
+    "episodio seguinte nas fontes"
+   ],
+   "l": [
+    "Na página das fontes, na linha dos filtros e à direita, tens os botões \"Episódio anterior\", \"Ir para a página do anime\" e \"Próximo episódio\". Assim podes mudar de episódio sem voltar atrás."
    ]
   },
   "reputacao": {
@@ -2818,7 +2919,7 @@
     "sitio da animelayer"
    ],
    "l": [
-    "O nosso site é https://animelayer.vercel.app 🌐"
+    "O nosso site é https://animelayer.app 🌐"
    ]
   },
   "fixar_seguir_topico": {
