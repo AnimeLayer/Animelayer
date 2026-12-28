@@ -1,7 +1,7 @@
 {
   "enabled": true,
-  "versionCode": 186,
+  "versionCode": 187,
   "versionName": "1.0.62",
-  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/macos-latest/animelayer_macos_1.0.0+186.zip",
-  "notes": "Mac: atualização automática mais fiável. Se a app estiver fora da pasta Aplicações, avisa-te."
+  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/macos-latest/animelayer_macos_1.0.0+187.zip",
+  "notes": "Mac: versão de teste do atualizador automático."
 }
