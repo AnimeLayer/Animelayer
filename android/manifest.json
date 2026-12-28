@@ -1,6 +1,6 @@
 {
-  "versionCode": 189,
+  "versionCode": 190,
   "versionName": "1.0.62",
-  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/android-latest/animelayer_1.0.0+189.apk",
-  "notes": "Android TV: interface com um tamanho adequado, navegação mais fácil e correções ao criar o perfil e o avatar."
+  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/android-latest/animelayer_1.0.0+190.apk",
+  "notes": "Corrigida a imagem aos quadrados e os engasgos durante a reprodução."
 }
