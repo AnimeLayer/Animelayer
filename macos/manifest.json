@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "versionCode": 182,
+  "versionCode": 183,
   "versionName": "1.0.62",
-  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/macos-latest/animelayer_macos_1.0.0+182.zip",
-  "notes": "Android TV: comando com modo de seleção ou de rato e ecrãs adaptados. A Loja e as LayerCoins estão abertas. Tópicos: editar na página completa e pedir a remoção. Correio com avatares e prémios mais claros. As conquistas mostram o que fizeste para as ganhar e já não se repetem. No topo do início, as novidades aparecem primeiro. Várias correções.",
-  "notesEn": "Same as Windows."
+  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/macos-latest/animelayer_macos_1.0.0+183.zip",
+  "notes": "Mac: a app já consegue ligar-se à Internet (entrar, ver o conteúdo e atualizar-se). Novo ícone.",
+  "notesEn": "macOS fix: the app can now connect to the internet, so signing in and updates work. New app icon. Mac users: please download it again from animelayer.app."
 }
