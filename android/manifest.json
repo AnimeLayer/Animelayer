@@ -1,6 +1,6 @@
 {
-  "versionCode": 183,
+  "versionCode": 184,
   "versionName": "1.0.62",
-  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/android-latest/animelayer_1.0.0+183.apk",
-  "notes": "Novo: Modo de compatibilidade de vídeo (Definições > Leitor). Liga-o se a app fechar ou o ecrã ficar preto ao abrir um episódio."
+  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/android-latest/animelayer_1.0.0+184.apk",
+  "notes": "Novo: em Definições > Leitor podes ver os episódios noutro leitor do telemóvel, se o nosso não se der bem com o teu aparelho."
 }
