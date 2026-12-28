@@ -1,8 +1,7 @@
 {
   "enabled": true,
-  "versionCode": 184,
+  "versionCode": 185,
   "versionName": "1.0.62",
-  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/macos-latest/animelayer_macos_1.0.0+184.zip",
-  "notes": "Mac: corrigido o fecho da app ao abrir um episódio (Macs Intel).",
-  "notesEn": "macOS fix: the app no longer closes when opening an episode on Intel Macs."
+  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/macos-latest/animelayer_macos_1.0.0+185.zip",
+  "notes": "Mac com chip Apple: corrigido o fecho da app ao abrir um episódio."
 }
