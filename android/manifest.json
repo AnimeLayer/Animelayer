@@ -1,7 +1,6 @@
 {
-  "versionCode": 182,
+  "versionCode": 183,
   "versionName": "1.0.62",
-  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/android-latest/animelayer_1.0.0+182.apk",
-  "notes": "Android TV: comando com modo de seleção ou de rato e ecrãs adaptados. A Loja e as LayerCoins estão abertas. Tópicos: editar na página completa e pedir a remoção. Correio com avatares e prémios mais claros. As conquistas mostram o que fizeste para as ganhar e já não se repetem. No topo do início, as novidades aparecem primeiro. Várias correções.",
-  "notesEn": "Same as Windows."
+  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/android-latest/animelayer_1.0.0+183.apk",
+  "notes": "Novo: Modo de compatibilidade de vídeo (Definições > Leitor). Liga-o se a app fechar ou o ecrã ficar preto ao abrir um episódio."
 }
