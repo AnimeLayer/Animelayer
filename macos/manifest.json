@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "versionCode": 183,
+  "versionCode": 184,
   "versionName": "1.0.62",
-  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/macos-latest/animelayer_macos_1.0.0+183.zip",
-  "notes": "Mac: a app já consegue ligar-se à Internet (entrar, ver o conteúdo e atualizar-se). Novo ícone.",
-  "notesEn": "macOS fix: the app can now connect to the internet, so signing in and updates work. New app icon. Mac users: please download it again from animelayer.app."
+  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/macos-latest/animelayer_macos_1.0.0+184.zip",
+  "notes": "Mac: corrigido o fecho da app ao abrir um episódio (Macs Intel).",
+  "notesEn": "macOS fix: the app no longer closes when opening an episode on Intel Macs."
 }
