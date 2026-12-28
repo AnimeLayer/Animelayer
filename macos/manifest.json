@@ -1,7 +1,7 @@
 {
   "enabled": true,
-  "versionCode": 185,
+  "versionCode": 186,
   "versionName": "1.0.62",
-  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/macos-latest/animelayer_macos_1.0.0+185.zip",
-  "notes": "Mac com chip Apple: corrigido o fecho da app ao abrir um episódio."
+  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/macos-latest/animelayer_macos_1.0.0+186.zip",
+  "notes": "Mac: atualização automática mais fiável. Se a app estiver fora da pasta Aplicações, avisa-te."
 }
