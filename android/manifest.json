@@ -1,6 +1,7 @@
 {
-  "versionCode": 191,
-  "versionName": "1.0.62",
-  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/android-latest/animelayer_1.0.0+191.apk",
-  "notes": "Corrigida a imagem que não aparecia em algumas TVs, melhorias no comando da TV, botão voltar e filtros das fontes guardados."
+  "versionCode": 192,
+  "versionName": "1.0.63",
+  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/android-latest/animelayer_1.0.0+192.apk",
+  "notes": "Modo vertical (beta) no telemóvel, com opção de voltar ao horizontal nas Definições. Android TV: modo de seleção por omissão e correções de imagem, comando e botão voltar. O Início mostra \"Continuar a ver\" e \"Saiu para ti\" mesmo vazios. O histórico do perfil tem um separador de respostas, com capas. A Minha lista mostra cada anime em separado. Os filtros das fontes ficam guardados e várias correções.",
+  "notesEn": "Same as Windows. Plus portrait mode (beta) on phones: use the whole app upright, with a bottom menu and rearranged pages, or switch back to landscape in Settings. Android TV now starts in selection mode. Fixes: picture on some TVs, remote and back button, and blocky video."
 }

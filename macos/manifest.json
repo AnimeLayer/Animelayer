@@ -1,7 +1,8 @@
 {
   "enabled": true,
-  "versionCode": 187,
-  "versionName": "1.0.62",
-  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/macos-latest/animelayer_macos_1.0.0+187.zip",
-  "notes": "Mac: versão de teste do atualizador automático."
+  "versionCode": 192,
+  "versionName": "1.0.63",
+  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/macos-latest/animelayer_macos_1.0.0+192.zip",
+  "notes": "O Início mostra \"Continuar a ver\" e \"Saiu para ti\" mesmo vazios. O histórico do perfil tem um separador de respostas, com capas. A Minha lista mostra cada anime em separado. Os filtros das fontes ficam guardados e várias correções. Mac: correções no início de sessão e na atualização automática.",
+  "notesEn": "Same as Windows. Plus a fix for signing in and for automatic updates."
 }

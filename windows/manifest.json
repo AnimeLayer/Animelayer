@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "versionCode": 182,
-  "versionName": "1.0.62",
-  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/windows-latest/animelayer_windows_1.0.0+182.zip",
-  "notes": "Android TV: comando com modo de seleção ou de rato e ecrãs adaptados. A Loja e as LayerCoins estão abertas. Tópicos: editar na página completa e pedir a remoção. Correio com avatares e prémios mais claros. As conquistas mostram o que fizeste para as ganhar e já não se repetem. No topo do início, as novidades aparecem primeiro. Várias correções.",
-  "notesEn": "Android TV: your remote can now jump between buttons or work as a mouse, with screens made for the TV. The Store and LayerCoins are open. Topics: edit on the full page and ask for removal. Mail now shows avatars and clearer rewards. Achievements tell you what you did to earn them and no longer pop up twice. The newest titles come first on the home banner. Several fixes."
+  "versionCode": 192,
+  "versionName": "1.0.63",
+  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/windows-latest/animelayer_windows_1.0.0+192.zip",
+  "notes": "O Início mostra \"Continuar a ver\" e \"Saiu para ti\" mesmo vazios. O histórico do perfil tem um separador de respostas, com capas. A Minha lista mostra cada anime em separado. Os filtros das fontes ficam guardados e várias correções.",
+  "notesEn": "Home shows Continue Watching and New for You even when you have nothing there yet. Your profile history has a new Replies tab and show covers. My List now shows each anime separately. Fixes: saved source filters, trending topics open the forum on the right filter, and more."
 }

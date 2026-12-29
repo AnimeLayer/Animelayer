@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "versionCode": 182,
-  "versionName": "1.0.62",
-  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/linux-latest/animelayer_linux_1.0.0+182.AppImage",
-  "notes": "Android TV: comando com modo de seleção ou de rato e ecrãs adaptados. A Loja e as LayerCoins estão abertas. Tópicos: editar na página completa e pedir a remoção. Correio com avatares e prémios mais claros. As conquistas mostram o que fizeste para as ganhar e já não se repetem. No topo do início, as novidades aparecem primeiro. Várias correções.",
+  "versionCode": 192,
+  "versionName": "1.0.63",
+  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/linux-latest/animelayer_linux_1.0.0+192.AppImage",
+  "notes": "O Início mostra \"Continuar a ver\" e \"Saiu para ti\" mesmo vazios. O histórico do perfil tem um separador de respostas, com capas. A Minha lista mostra cada anime em separado. Os filtros das fontes ficam guardados e várias correções.",
   "notesEn": "Same as Windows."
 }
