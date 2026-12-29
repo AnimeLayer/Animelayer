@@ -1,6 +1,6 @@
 {
-  "versionCode": 190,
+  "versionCode": 191,
   "versionName": "1.0.62",
-  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/android-latest/animelayer_1.0.0+190.apk",
-  "notes": "Corrigida a imagem aos quadrados e os engasgos durante a reprodução."
+  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/android-latest/animelayer_1.0.0+191.apk",
+  "notes": "Corrigida a imagem que não aparecia em algumas TVs, melhorias no comando da TV, botão voltar e filtros das fontes guardados."
 }
