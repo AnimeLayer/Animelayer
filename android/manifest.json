@@ -1,7 +1,7 @@
 {
-  "versionCode": 196,
+  "versionCode": 197,
   "versionName": "1.0.64",
-  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/android-latest/animelayer_1.0.0+196.apk",
-  "notes": "Teste do \"Arranque rápido\": com essa opção ligada, a app envia um diagnóstico anónimo quando um episódio demora a abrir (temporário).",
-  "notesEn": "Fast start test: with that option on, the app sends an anonymous diagnostic when an episode takes long to open (temporary)."
+  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/android-latest/animelayer_1.0.0+197.apk",
+  "notes": "Os episódios começam muito mais depressa, com menos descarregado. Novo \"Entrar no último perfil\" em Definições → Geral.",
+  "notesEn": "Episodes now start much faster, with less downloaded. New option in Settings, General to go straight into your last profile."
 }
