@@ -1,7 +1,7 @@
 {
-  "versionCode": 195,
+  "versionCode": 196,
   "versionName": "1.0.64",
-  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/android-latest/animelayer_1.0.0+195.apk",
-  "notes": "\"Arranque rápido (experimental)\" (Definições → Leitor, desligado por omissão) melhorado: pede primeiro só o necessário para começar o episódio.",
-  "notesEn": "Improved experimental \"Fast start\" option (Settings, Player, off by default): it now fetches only what is needed to begin the episode first."
+  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/android-latest/animelayer_1.0.0+196.apk",
+  "notes": "Teste do \"Arranque rápido\": com essa opção ligada, a app envia um diagnóstico anónimo quando um episódio demora a abrir (temporário).",
+  "notesEn": "Fast start test: with that option on, the app sends an anonymous diagnostic when an episode takes long to open (temporary)."
 }
