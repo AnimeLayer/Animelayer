@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "versionCode": 192,
-  "versionName": "1.0.63",
-  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/windows-latest/animelayer_windows_1.0.0+192.zip",
-  "notes": "O Início mostra \"Continuar a ver\" e \"Saiu para ti\" mesmo vazios. O histórico do perfil tem um separador de respostas, com capas. A Minha lista mostra cada anime em separado. Os filtros das fontes ficam guardados e várias correções.",
-  "notesEn": "Home shows Continue Watching and New for You even when you have nothing there yet. Your profile history has a new Replies tab and show covers. My List now shows each anime separately. Fixes: saved source filters, trending topics open the forum on the right filter, and more."
+  "versionCode": 193,
+  "versionName": "1.0.64",
+  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/windows-latest/animelayer_windows_1.0.0+193.zip",
+  "notes": "Os episódios abrem mais depressa. O próximo só começa a ser preparado a meio do atual, para não atrasar o que estás a ver. Janela de estatísticas mais simples, novo cartão no Discord e opção de entrar logo no último perfil.",
+  "notesEn": "Episodes start faster. The next one only starts preparing halfway through the current one, so it no longer slows down what you are watching. Simpler statistics window, a new Discord card and an option to go straight into your last profile."
 }
