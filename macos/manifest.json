@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "versionCode": 192,
-  "versionName": "1.0.63",
-  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/macos-latest/animelayer_macos_1.0.0+192.zip",
-  "notes": "O Início mostra \"Continuar a ver\" e \"Saiu para ti\" mesmo vazios. O histórico do perfil tem um separador de respostas, com capas. A Minha lista mostra cada anime em separado. Os filtros das fontes ficam guardados e várias correções. Mac: correções no início de sessão e na atualização automática.",
-  "notesEn": "Same as Windows. Plus a fix for signing in and for automatic updates."
+  "versionCode": 193,
+  "versionName": "1.0.64",
+  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/macos-latest/animelayer_macos_1.0.0+193.zip",
+  "notes": "Os episódios abrem mais depressa. O próximo só começa a ser preparado a meio do atual, para não atrasar o que estás a ver. Janela de estatísticas mais simples, novo cartão no Discord e opção de entrar logo no último perfil.",
+  "notesEn": "Same as Windows."
 }
