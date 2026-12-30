@@ -2,5 +2,6 @@
   "versionCode": 193,
   "versionName": "1.0.64",
   "url": "https://github.com/AnimeLayer/Animelayer/releases/download/android-latest/animelayer_1.0.0+193.apk",
-  "notes": "Android TV: seleção mais suave e a começar no Início, novo \"Modo de imagem alternativo\" para TVs com som sem imagem ou cores erradas, e correção ao trocar de fonte no leitor."
+  "notes": "Android TV: seleção mais suave e a começar no Início, novo \"Modo de imagem alternativo\" para TVs com som sem imagem ou cores erradas, e correção ao trocar de fonte no leitor.",
+  "notesEn": "Android TV: smoother remote selection that starts on Home, a new \"alternative picture mode\" for TVs with sound but no picture or wrong colours, and switching sources in the player works again after a failed one."
 }
