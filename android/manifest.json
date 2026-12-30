@@ -1,7 +1,7 @@
 {
-  "versionCode": 194,
+  "versionCode": 195,
   "versionName": "1.0.64",
-  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/android-latest/animelayer_1.0.0+194.apk",
-  "notes": "Novo \"Arranque rápido (experimental)\" em Definições → Leitor, desligado por omissão, para os episódios abrirem com menos descarregado. Novo \"Entrar no último perfil\" em Definições → Geral.",
-  "notesEn": "New experimental \"Fast start\" option in Settings, Player (off by default) so episodes can open with less downloaded. New option in Settings, General to go straight into your last profile."
+  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/android-latest/animelayer_1.0.0+195.apk",
+  "notes": "\"Arranque rápido (experimental)\" (Definições → Leitor, desligado por omissão) melhorado: pede primeiro só o necessário para começar o episódio.",
+  "notesEn": "Improved experimental \"Fast start\" option (Settings, Player, off by default): it now fetches only what is needed to begin the episode first."
 }
