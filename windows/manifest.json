@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "versionCode": 193,
-  "versionName": "1.0.64",
-  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/windows-latest/animelayer_windows_1.0.0+193.zip",
-  "notes": "Os episódios abrem mais depressa. O próximo só começa a ser preparado a meio do atual, para não atrasar o que estás a ver. Janela de estatísticas mais simples, novo cartão no Discord e opção de entrar logo no último perfil.",
-  "notesEn": "Episodes start faster. The next one only starts preparing halfway through the current one, so it no longer slows down what you are watching. Simpler statistics window, a new Discord card and an option to go straight into your last profile."
+  "versionCode": 198,
+  "versionName": "1.0.65",
+  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/windows-latest/animelayer_windows_1.0.0+198.zip",
+  "notes": "Há uma pequena surpresa à tua espera quando o relógio bater a meia-noite. Também há três rankings mensais novos (temporadas concluídas, clássicos e respostas recebidas), prémios até ao top 100 e uma caixa \"Como conta\" em cada ranking. As conquistas deixam de interromper o episódio e há uma pequena pausa depois da transição, antes de começar.",
+  "notesEn": "A little surprise is waiting for you when the clock strikes midnight. Also new: three monthly rankings (completed seasons, classics and replies received), prizes now reaching the top 100, and a \"How it counts\" box on every ranking. Achievement pop-ups no longer interrupt your episode, and there is a short pause after the transition before it starts."
 }

@@ -1,7 +1,7 @@
 {
-  "versionCode": 197,
-  "versionName": "1.0.64",
-  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/android-latest/animelayer_1.0.0+197.apk",
-  "notes": "Os episódios começam muito mais depressa, com menos descarregado. Novo \"Entrar no último perfil\" em Definições → Geral.",
-  "notesEn": "Episodes now start much faster, with less downloaded. New option in Settings, General to go straight into your last profile."
+  "versionCode": 198,
+  "versionName": "1.0.65",
+  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/android-latest/animelayer_1.0.0+198.apk",
+  "notes": "Há uma pequena surpresa à tua espera quando o relógio bater a meia-noite. Também há três rankings mensais novos (temporadas concluídas, clássicos e respostas recebidas), prémios até ao top 100 e uma caixa \"Como conta\" em cada ranking. As conquistas deixam de interromper o episódio e há uma pequena pausa depois da transição, antes de começar.",
+  "notesEn": "Same as Windows."
 }

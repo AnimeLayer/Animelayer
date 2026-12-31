@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "versionCode": 192,
-  "versionName": "1.0.63",
-  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/linux-latest/animelayer_linux_1.0.0+192.AppImage",
-  "notes": "O Início mostra \"Continuar a ver\" e \"Saiu para ti\" mesmo vazios. O histórico do perfil tem um separador de respostas, com capas. A Minha lista mostra cada anime em separado. Os filtros das fontes ficam guardados e várias correções.",
+  "versionCode": 198,
+  "versionName": "1.0.65",
+  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/linux-latest/animelayer_linux_1.0.0+198.AppImage",
+  "notes": "Há uma pequena surpresa à tua espera quando o relógio bater a meia-noite. Também há três rankings mensais novos (temporadas concluídas, clássicos e respostas recebidas), prémios até ao top 100 e uma caixa \"Como conta\" em cada ranking. As conquistas deixam de interromper o episódio e há uma pequena pausa depois da transição, antes de começar.",
   "notesEn": "Same as Windows."
 }
