@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "versionCode": 198,
-  "versionName": "1.0.65",
-  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/windows-latest/animelayer_windows_1.0.0+198.zip",
-  "notes": "Há uma pequena surpresa à tua espera quando o relógio bater a meia-noite. Também há três rankings mensais novos (temporadas concluídas, clássicos e respostas recebidas), prémios até ao top 100 e uma caixa \"Como conta\" em cada ranking. As conquistas deixam de interromper o episódio e há uma pequena pausa depois da transição, antes de começar.",
-  "notesEn": "A little surprise is waiting for you when the clock strikes midnight. Also new: three monthly rankings (completed seasons, classics and replies received), prizes now reaching the top 100, and a \"How it counts\" box on every ranking. Achievement pop-ups no longer interrupt your episode, and there is a short pause after the transition before it starts."
+  "versionCode": 199,
+  "versionName": "1.0.67",
+  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/windows-latest/animelayer_windows_1.0.0+199.zip",
+  "notes": "Botão novo para sincronizar as legendas automaticamente. Opção para desligar a transição do episódio. Definições arrumadas por secções. Já podes dar gosto nas avaliações da janela de atividade. No modo vertical os botões ficam numa só linha. Mais fontes de ligação nos torrents em Android e Linux. As conquistas abrem mais depressa, os títulos longos já não estragam o fórum, e há melhorias de segurança.",
+  "notesEn": "New button to auto-sync subtitles. Optional setting to turn off the episode transition. Settings are now organised in sections. You can like ratings in the activity window. Vertical mode keeps the action buttons on one line. More peers for torrents on Android and Linux. The achievements page opens faster, long titles no longer break the forum, and there are security improvements."
 }
