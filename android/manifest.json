@@ -1,7 +1,7 @@
 {
-  "versionCode": 200,
-  "versionName": "1.0.67",
-  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/android-latest/animelayer_1.0.0+200.apk",
-  "notes": "Botão novo para sincronizar as legendas automaticamente. Opção para desligar a transição do episódio. Definições arrumadas por secções. Já podes dar gosto nas avaliações da janela de atividade. No modo vertical os botões ficam numa só linha. Mais fontes de ligação nos torrents em Android e Linux. As conquistas abrem mais depressa, os títulos longos já não estragam o fórum, e há melhorias de segurança.",
-  "notesEn": "New button to auto-sync subtitles. Optional setting to turn off the episode transition. Settings are now organised in sections. You can like ratings in the activity window. Vertical mode keeps the action buttons on one line. More peers for torrents on Android and Linux. The achievements page opens faster, long titles no longer break the forum, and there are security improvements."
+  "versionCode": 201,
+  "versionName": "1.0.68",
+  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/android-latest/animelayer_1.0.0+201.apk",
+  "notes": "Os episódios voltam a abrir mais depressa nos torrents em Android.",
+  "notesEn": "Episodes should start faster again with torrents on Android."
 }
