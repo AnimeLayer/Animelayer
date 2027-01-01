@@ -1,7 +1,7 @@
 {
-  "versionCode": 199,
-  "versionName": "1.0.66",
-  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/android-latest/animelayer_1.0.0+199.apk",
-  "notes": "Android TV: o botão Voltar recua agora página a página e, no Início, pergunta antes de fechar a app. Escolher um filtro nas fontes já não te tira da página. A janela da grande atualização percorre-se com o comando, secção a secção. No Android, o Voltar deixa de fechar a app sem querer.",
-  "notesEn": "Android TV: the Back button now goes back page by page, and on Home it asks before closing the app. Choosing a source filter no longer throws you out of the page. The big update window can now be scrolled with the remote, section by section. On Android, Back no longer closes the app unexpectedly."
+  "versionCode": 200,
+  "versionName": "1.0.67",
+  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/android-latest/animelayer_1.0.0+200.apk",
+  "notes": "Botão novo para sincronizar as legendas automaticamente. Opção para desligar a transição do episódio. Definições arrumadas por secções. Já podes dar gosto nas avaliações da janela de atividade. No modo vertical os botões ficam numa só linha. Mais fontes de ligação nos torrents em Android e Linux. As conquistas abrem mais depressa, os títulos longos já não estragam o fórum, e há melhorias de segurança.",
+  "notesEn": "New button to auto-sync subtitles. Optional setting to turn off the episode transition. Settings are now organised in sections. You can like ratings in the activity window. Vertical mode keeps the action buttons on one line. More peers for torrents on Android and Linux. The achievements page opens faster, long titles no longer break the forum, and there are security improvements."
 }
