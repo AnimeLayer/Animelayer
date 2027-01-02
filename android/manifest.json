@@ -1,7 +1,7 @@
 {
-  "versionCode": 201,
-  "versionName": "1.0.68",
-  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/android-latest/animelayer_1.0.0+201.apk",
-  "notes": "Os episódios voltam a abrir mais depressa nos torrents em Android.",
-  "notesEn": "Episodes should start faster again with torrents on Android."
+  "versionCode": 202,
+  "versionName": "1.0.69",
+  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/android-latest/animelayer_1.0.0+202.apk",
+  "notes": "Muito mais rápida: páginas de anime e cartoon, perfis, voltar ao Início e a entrada no perfil. O separador Temas volta a funcionar e há um botão para criares o teu avatar.",
+  "notesEn": "Much faster: anime and cartoon pages, profiles, going back to Home and the profile entry animation. The Themes tab works again and there is a button to create your own avatar."
 }
