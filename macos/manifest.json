@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "versionCode": 199,
-  "versionName": "1.0.67",
-  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/macos-latest/animelayer_macos_1.0.0+199.zip",
-  "notes": "Botão novo para sincronizar as legendas automaticamente. Opção para desligar a transição do episódio. Definições arrumadas por secções. Já podes dar gosto nas avaliações da janela de atividade. No modo vertical os botões ficam numa só linha. Mais fontes de ligação nos torrents em Android e Linux. As conquistas abrem mais depressa, os títulos longos já não estragam o fórum, e há melhorias de segurança.",
-  "notesEn": "New button to auto-sync subtitles. Optional setting to turn off the episode transition. Settings are now organised in sections. You can like ratings in the activity window. Vertical mode keeps the action buttons on one line. More peers for torrents on Android and Linux. The achievements page opens faster, long titles no longer break the forum, and there are security improvements."
+  "versionCode": 202,
+  "versionName": "1.0.69",
+  "url": "https://github.com/AnimeLayer/Animelayer/releases/download/macos-latest/animelayer_macos_1.0.0+202.zip",
+  "notes": "Muito mais rápida: páginas de anime e cartoon, perfis, voltar ao Início e a entrada no perfil. O separador Temas volta a funcionar e há um botão para criares o teu avatar.",
+  "notesEn": "Much faster: anime and cartoon pages, profiles, going back to Home and the profile entry animation. The Themes tab works again and there is a button to create your own avatar."
 }
